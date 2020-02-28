@@ -3,4 +3,4 @@ Aprenda a programar em linguagem Shell Script no nosso canal no Youtube, o
 
 Abraços,
 
-Murilo Santiago e Rodolfo Dirack
+Rodolfo Dirack
