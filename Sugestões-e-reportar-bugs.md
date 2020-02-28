@@ -1,9 +1,11 @@
 Qualquer sugestão ou problema (bug) encontrado durante a utilização deste material, 
-deve ser reportado na aba [issues](https://github.com/Dirack/Shell-Script/issues) deste repositório.
+deve ser reportado na aba [issues](https://github.com/Dirack/ProcessamentoSismicoSU/issues) deste repositório.
 
-E deve-se notificar por email o responsável pela manutenção do código:
+E deve-se notificar por email os responsáveis pela manutenção do código:
 
 	rodolfo_profissional@hotmail.com (Rodolfo Dirack).
+
+        murilovj@gmail.com (Murilo Santiago)
 
 Quando reportar um bug é importante explicitar em que situação este foi produzido
 para que possa ser reproduzido pelo autor, a versão do programa e fornecer toda informação
