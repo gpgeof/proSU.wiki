@@ -2,7 +2,7 @@
 
 A seguir a descrição detalhada do passo-a-passo para contribuir com este projeto:
 
-**1. Faça o _fork_ do projeto em <https://github.com/Dirack/Shellinclude/fork>**
+**1. Faça o _fork_ do projeto em <https://github.com/Dirack/ProcessamentoSismicoSU/fork>**
 
 Este projeto é de código aberto e distribuído sob a lincença GPL3. Ao fazer o fork você automaticamente
 concorda com os termos dispostos nesta Licença de uso.
