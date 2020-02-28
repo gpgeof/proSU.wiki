@@ -3,9 +3,11 @@ deve ser reportado na aba [issues](https://github.com/Dirack/ProcessamentoSismic
 
 E deve-se notificar por email os responsáveis pela manutenção do código:
 
-	rodolfo_profissional@hotmail.com (Rodolfo Dirack).
+```
+	rodolfo_profissional@hotmail.com (Rodolfo Dirack)
 
         murilovj@gmail.com (Murilo Santiago)
+```
 
 Quando reportar um bug é importante explicitar em que situação este foi produzido
 para que possa ser reproduzido pelo autor, a versão do programa e fornecer toda informação
