@@ -1,7 +1,9 @@
-Material produzido por Rodolfo A. C. Neves (Dirack),
-integrante do Grupo de Programação Aplicada à Geofísica (GPGEOF).
+Material produzido por Murilo Santiago e Rodolfo A. C. Neves (Dirack),
+integrantes do Grupo de Programação Aplicada à Geofísica (GPGEOF).
 
 Contato:
+
+-Página no github [Murilo](https://github.com/sanmurilo)
 
 -Página no github [Dirack](https://github.com/Dirack).
 
