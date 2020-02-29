@@ -1,4 +1,4 @@
-# Welcome to the ProSU wiki!
+# Bem vindo ao ProSU wiki!
 
 <img src="https://github.com/Dirack/proSU/blob/master/relatorio_original/figuras/cap2/prosu.png" width="800">
 
