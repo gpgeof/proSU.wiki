@@ -6,7 +6,8 @@ ProSU é uma biblioteca Shell Script para o pacote de processamento sísmico Sei
 
 ### Programas da versão atual - [v1.0](https://github.com/Dirack/proSU) (Beta)
 
-* **TO DO**
+* **geomodel**:
+* **interfaceBuilder**:
 
 ### Contribua com a esta versão da biblioteca proSU
 
