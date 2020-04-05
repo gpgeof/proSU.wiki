@@ -8,11 +8,6 @@ E deve-se notificar por email os responsáveis pela manutenção do código:
         murilovj@gmail.com (Murilo Santiago)
 ```
 
-Quando reportar um bug é importante explicitar em que situação este foi produzido
-para que possa ser reproduzido pelo autor, a versão do programa e fornecer toda informação
-relevante possível.
+Quando reportar um bug é importante explicitar em que situação este foi produzido para que possa ser reproduzido pelo autor, a versão do programa e do Sistema Operacional e toda informação relevante possível.
 
-Quando propor uma sugestão também é importante manter o mesmo nível de clareza a respeito de
-qual o resultado deseja obter com a sugestão (nova feature, melhoria no código, etc), a versão
-do programa onde esta sugestão se aplica e avaliar se esta sugestão já não foi proposta ou
-satisfeita em alguma versão posterior.
+Quando propor uma sugestão também é importante manter o mesmo nível de clareza a respeito de qual o resultado deseja obter com a sugestão (nova feature, melhoria no código, etc), a versão do programa onde esta sugestão se aplica e avaliar se esta sugestão já não foi proposta ou satisfeita em alguma versão posterior.
