@@ -3,11 +3,11 @@
 Baixe este modelo no link a seguir:
 [modelo.zip](https://github.com/Dirack/proSU/files/4434277/modelo.zip)
 
-A imagem eps do modelo:
+* A imagem eps do modelo:
 
 ![modelo.eps](https://user-images.githubusercontent.com/30205197/78503965-71423c80-7740-11ea-9bf3-3e15055692ce.png)
 
-O arquivo itf que gera este modelo:
+* O arquivo itf que gera este modelo:
 
 ```
 # Arquivo de interfaces para o programa geomodel
