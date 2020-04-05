@@ -3,11 +3,12 @@
 <img src="https://github.com/Dirack/ProcessamentoSismicoSU/blob/master/campovel_suavizado.png" width="600">
 
 ProSU é uma biblioteca Shell Script para o pacote de processamento sísmico Seismic Unix (SU).
+Os programas desta biblioteca são interfaces de linha de comandos para facilitar o fluxo de trabalho com o pacote SU. Os programas do SU são chamados internamente a partir das opções e flags definidas nos scripts da proSU.
 
 ### Programas da versão atual - [v1.0](https://github.com/Dirack/proSU) (Beta)
 
-* **geomodel**:
-* **interfaceBuilder**:
+* **geomodel**: Gerar modelos da subsuperfície para a modelagem com o programa triseis, a partir de arquivos '.itf'.
+* **interfaceBuilder**: Criar arquivos de interfaces '.itf' lidos pelo programa geomodel.
 
 ### Contribua com a esta versão da biblioteca proSU
 
