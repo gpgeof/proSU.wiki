@@ -7,8 +7,8 @@ Os programas desta biblioteca são interfaces de linha de comandos para facilita
 
 ### Programas da versão atual - [v1.0](https://github.com/Dirack/proSU) (Beta)
 
-* **geomodel**: Gerar modelos da subsuperfície para a modelagem com o programa triseis, a partir de arquivos '.itf'.
-* **interfaceBuilder**: Criar arquivos de interfaces '.itf' lidos pelo programa geomodel.
+* **[geomodel](https://github.com/Dirack/proSU/wiki/geomodel)**: Gerar modelos da subsuperfície para a modelagem com o programa triseis, a partir de arquivos '.itf'.
+* **[interfaceBuilder](https://github.com/Dirack/proSU/wiki/interfaceBuilder)**: Criar arquivos de interfaces '.itf' lidos pelo programa geomodel.
 
 ### Contribua com a esta versão da biblioteca proSU
 
