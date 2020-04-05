@@ -3,6 +3,12 @@
 
 Baixe este modelo no link a seguir: [forelIntrusaoAltavel.zip](https://github.com/Dirack/proSU/files/4434729/forelIntrusaoAltavel.zip)
 
+* Imagem eps do modelo:
+
+![intrusão](https://user-images.githubusercontent.com/30205197/78509322-9c8a5300-7763-11ea-93b9-b15564a92090.png)
+
+* Arquivo itf para gerar o modelo:
+
 ```
 # Arquivo de interfaces para o programa geomodel
 # As linhas iniciadas com '#' serão ignoradas!
