@@ -34,9 +34,9 @@ As branches principal e de desenvolvimento também seguem regras de nomeação:
 
 A incorporação das branches ao repositório seguem a seguinte regra de _gitflow_:
 
-- As branches a seguir são abertas a partir da branch de desenvolvimento e incorporadas nas branches de desenvolvimento da versão atual: Branches features, documentation e test.
+- As branches a seguir são abertas e incorporadas nas branches de desenvolvimento da versão atual: Branches features, documentation e test.
 
-- As branches a seguir são abertas a partir da master e incorporadas na master: Branches develop e hotfix.
+- As branches a seguir são abertas e incorporadas na master: Branches develop e hotfix.
 
 - A branch master só recebe modificações de novas versões do repositório provenientes de develop e correções de bug de hotfix
 
