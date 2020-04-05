@@ -9,7 +9,7 @@ Na aba issues você terá a opção de 4 templates de modificações: Feature re
 
 Escolha um template e preencha a descrição da sua solicitação. Não é necessário apagar os títulos em negrito dos templates de issues. Seja o mais claro possível, e aproveite para descrever bem a sua solicitação, utilize imagens e trechos de código se for preciso.
 
-Se a sua contribuição é a solução de uma issue que já está definida neste repositório, ignore este passo.
+Se a sua contribuição é a solução de uma issue que já está definida, ignore este passo.
 
 **2. Faça o _fork_ do projeto em <https://github.com/Dirack/proSU/fork>**
 
