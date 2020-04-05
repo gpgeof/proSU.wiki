@@ -1,3 +1,3 @@
 interfaceBuilder
 
-Baixe [modelos itf prontos](https://github.com/Dirack/proSU/wiki/Modelos-de-exemplo) para testar este programa
+Baixe [modelos itf](https://github.com/Dirack/proSU/wiki/Modelos-de-exemplo) prontos para testar este programa
