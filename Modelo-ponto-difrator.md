@@ -3,6 +3,12 @@
 
 Baixe este modelo no link a seguir: [forelDifrator.zip](https://github.com/Dirack/proSU/files/4434730/forelDifrator.zip)
 
+* Imagem eps do modelo:
+
+![ponto difrator](https://user-images.githubusercontent.com/30205197/78509341-baf04e80-7763-11ea-9852-6638b2872925.png)
+
+* Arquivo itf para gerar o modelo:
+
 ```
 # Arquivo de interfaces para o programa geomodel
 # As linhas iniciadas com '#' serão ignoradas!
