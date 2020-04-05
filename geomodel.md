@@ -5,11 +5,11 @@ processamento sísmico SU. Este programa gera o modelo a partir das interfaces d
 
 [Baixe aqui vários exemplos de modelos prontos para testar este programa](https://github.com/Dirack/proSU/wiki/Modelos-de-exemplo) 
 
-RESUMO DAS OPÇÕES
+#### RESUMO DAS OPÇÕES
 
-[ -h | -v | -m | -i ]
+[\-h] [\-\-help] [\-v] [\-\-version] [\-m] [\-\-model] [\-i] [\-\-image]
 
-DESCRIÇÃO DAS OPÇÕES
+#### DESCRIÇÃO DAS OPÇÕES
 
 \-h \-\-help
 
@@ -27,7 +27,7 @@ Gerar o modelo de interfaces no fomato binário lido pelo programa triseis
 
 Gerar imagem eps de modelo gerado com a opção -m
 
-EXEMPLO DE USO
+#### EXEMPLOS DE USO
 
 * Para gerar um modelo em formato binário a partir de um arquivo de interfaces:
 
