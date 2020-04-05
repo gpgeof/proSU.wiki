@@ -1,6 +1,6 @@
 Qualquer sugestão ou problema (bug) encontrado durante a utilização deste material, deve ser reportado na aba [issues](https://github.com/Dirack/proSU/issues) deste repositório em uma issue do tipo Bug report.
 
-E deve-se notificar por email os responsáveis pela manutenção do código:
+Após a criação da issue, notificar por email os responsáveis pela manutenção do código:
 
 ```
 	rodolfo_profissional@hotmail.com (Rodolfo Dirack)
