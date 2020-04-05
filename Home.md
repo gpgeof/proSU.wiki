@@ -1,6 +1,6 @@
 # Bem vindo ao ProSU wiki!
 
-<img src="https://github.com/Dirack/proSU/blob/master/relatorio_original/figuras/cap2/prosu.png" width="800">
+<img src="https://github.com/Dirack/ProcessamentoSismicoSU/blob/master/campovel_suavizado.png" width="600">
 
 ProSU é uma biblioteca Shell Script para o pacote de processamento sísmico Seismic Unix (SU).
 
