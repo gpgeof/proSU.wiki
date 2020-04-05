@@ -32,7 +32,7 @@ As branches principal e de desenvolvimento também seguem regras de nomeação:
 - A branch de desenvolvimento é aberta pelo administrador do repositório, seu nome é 'develop/VERSAO' (Versão é a tag da versão atual que está sendo desenvolvida)
 - A branch principal é a master e somente o administrador pode fazer modificações nesta branch
 
-A incorporação das branches ao repositório seguem a seguinte regra de _gitflow_:
+A incorporação das branches ao repositório seguem a regra do _gitflow_:
 
 - As branches a seguir são abertas e incorporadas nas branches de desenvolvimento da versão atual: Branches features, documentation e test.
 
@@ -99,13 +99,13 @@ abaixo:
 
 **4. Faça o _Push_ das suas modificações no seu repositório.**
 
-Basta utilizar o comando a seguir para fazer o push das suas alterações já commitadas para a branch correspondente:
+Basta utilizar o comando a seguir para fazer o push das suas alterações já commitadas para a branch correspondente no seu fork  do repositório:
 
 ```sh
 ~$ git push origin feature/issue/3
 ```
 
-Depois de fazer o push para o seu fork do repositório, faça o pull request para a branch correspondente, seguindo a regra descrita no passo 3.
+Depois de fazer o push para o seu fork do repositório, faça o pull request para a branch correspondente deste repositório, seguindo a regra descrita no passo 3.
 
 **5. Crie um novo _Pull Request_ com uma descrição clara de suas modificações.**
 
@@ -115,3 +115,5 @@ utilize imagens e trechos de código para detalhar a sua contribuição sempre q
 Acrescentar exemplos de uso e testes automatizados ao seu Pull Request aumenta a probabilidade de aceitação.
 Não esqueça de documentar estes testes e exemplos em arquivos README e agrupá-los em um diretório
 separado.
+
+Se forem testes automatizados, descreva o resultado esperado, o teste e o critério utilizado para a validação.
