@@ -34,20 +34,22 @@ Exibe a versão do programa e sai
 
 A primeira interface é a própria superfície de aquisição (zmin constante) gerada no momento da criação do modelo.
 
-* Adicionar uma interface ao modelo:
+* Adicionar uma interface ao modelo com os pontos (0,1), (12,1.5) e slooth 0.6 (vagarosidade ao quadrado):
 
 ```sh
-~$ interfaceBuilder -a <arquivo.itf> x=x1,x2,x3...xn y=y1,y2,y3...yn sfill=p1,s1
+~$ interfaceBuilder -a arquivo.itf x=0,12 y=1,1.5 sfill=0.5,0.6
 ```
 
+* Exibir informações sobre as interfaces e camadas no modelo:
+
 ```sh
-~$ interfaceBuilder -s <arquivo.itf>
+~$ interfaceBuilder -s arquivo.itf
 ```
 
 * Para remover a última interface adicionada ao modelo (A primeira interface não pode ser removida):
 
 ```sh
-~$ interfaceBuilder -r <arquivo.itf>
+~$ interfaceBuilder -r arquivo.itf
 ```
 
 [Para mais detalhes consulte os manuais de uso dos programas desta biblioteca](https://github.com/Dirack/proSU/blob/master/manuais).
