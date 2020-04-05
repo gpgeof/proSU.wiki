@@ -11,20 +11,16 @@ processamento sísmico SU. Este programa gera o modelo a partir das interfaces d
 
 #### DESCRIÇÃO DAS OPÇÕES
 
-\-h \-\-help
-
+**\-h \-\-help**
 Exibe essa tela de ajuda e sai
 
-\-v \-\-version
-
+**\-v \-\-version**
 Exibe a versão do programa e sai
 
-\-m \-\-model
-
+**\-m \-\-model**
 Gerar o modelo de interfaces no fomato binário lido pelo programa triseis
 
-\-i \-\-image
-
+**\-i \-\-image**
 Gerar imagem eps de modelo gerado com a opção -m
 
 #### EXEMPLOS DE USO
