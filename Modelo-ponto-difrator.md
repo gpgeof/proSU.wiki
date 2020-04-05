@@ -1,5 +1,7 @@
-- modelo
-https://github.com/Dirack/proSU/files/4434730/forelDifrator.zip
+> Modelo de um ponto difrator retirado do livro Seismic data processing with SU
+> de David Forel e Wayne Pannington.
+
+Baixe este modelo no link a seguir: [forelDifrator.zip](https://github.com/Dirack/proSU/files/4434730/forelDifrator.zip)
 
 ```
 # Arquivo de interfaces para o programa geomodel
