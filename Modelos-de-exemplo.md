@@ -1,6 +1,6 @@
 A seguir alguns exemplos de modelos gerados pelo programa geomodel a partir de arquivos '.itf'.
 
-- [modelo.itf](https://github.com/Dirack/proSU/files/4434277/modelo.zip)
+- [modelo.itf](https://github.com/Dirack/proSU/wiki/modelo.itf)
 
 Estes podem ser carregados no programa geomodel para gerar o binário lido pelo programa triseis da seguinte maneira:
 
