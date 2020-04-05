@@ -20,14 +20,17 @@ concorda com os termos dispostos nesta Licença de uso.
 
 **3. Crie uma _branch_ para sua modificação.**
 
-No seu fork do projeto crie uma nova branch com um nome que faça referência à issue que voce criou no passo 1, da seguinte maneira (ID é o número da issue): 
+No seu fork do projeto, crie uma nova branch com um nome que faça referência à issue que voce criou no passo 1 da seguinte maneira (ID é o número da issue): 
 
 - Se a issue que você criou é uma _Feature request_, o nome da branch será 'feature/issue/ID' 
 - Se a issue que você criou é uma _Documentation request_, o nome da branch será 'documentation/issue/ID' 
 - Se a issue que você criou é uma _Test request_, o nome da branch será 'test/issue/ID' 
 - Se a issue que você criou é uma _Bug report_, o nome da branch será 'hotfix/issue/ID'
-- A branch de desenvolvimento é aberta pelo administrador do repositório, seu nome é 'develop/VERSAO'
-- A branch principal é a master e somente o administrador pode fazer modificações nela
+
+As branches principal e de desenvolvimento também seguem regras de nomeação:
+
+- A branch de desenvolvimento é aberta pelo administrador do repositório, seu nome é 'develop/VERSAO' (Versão é a tag da versão atual que está sendo desenvolvida)
+- A branch principal é a master e somente o administrador pode fazer modificações nesta branch
 
 A incorporação das branches ao repositório seguem a seguinte regra de _gitflow_:
 
