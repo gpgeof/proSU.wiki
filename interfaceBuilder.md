@@ -1,3 +1,39 @@
-interfaceBuilder
+#### Gerar arquivos de interfaces para o programa geomodel criar modelos da subsuperfície.
 
-Baixe [modelos itf](https://github.com/Dirack/proSU/wiki/Modelos-de-exemplo) prontos para testar este programa
+INTERFACEBUILDER é um auxiliar para a criação de arquivos .itf que definem as interfaces e velocidades das camadas dos modelos da subsuperfície gerados pelo programa geomodel.
+
+[Baixe aqui vários exemplos de modelos prontos para testar este programa](https://github.com/Dirack/proSU/wiki/Modelos-de-exemplo) 
+
+#### RESUMO DAS OPÇÕES
+
+[\-h] [\-\-help] [\-v] [\-\-version] [\-m] [\-\-model] [\-i] [\-\-image]
+
+#### DESCRIÇÃO DAS OPÇÕES
+
+**\-h \-\-help**
+Exibe essa tela de ajuda e sai
+
+**\-v \-\-version**
+Exibe a versão do programa e sai
+
+**\-m \-\-model**
+Gerar o modelo de interfaces no fomato binário lido pelo programa triseis
+
+**\-i \-\-image**
+Gerar imagem eps de modelo gerado com a opção -m
+
+#### EXEMPLOS DE USO
+
+* Para gerar um modelo em formato binário a partir de um arquivo de interfaces:
+
+```sh
+~$ geomodel -m <modelo.bin> <interfaces.itf>
+```
+
+* Para gerar uma imagem eps a partir do arquivo binário gerado anteriormente e do arquivo de interfaces:
+
+```sh
+~$ geomodel -i <modelo.bin> <interfaces.itf>
+```
+
+[Para mais detalhes consulte os manuais de uso dos programas desta biblioteca](https://github.com/Dirack/proSU/blob/master/manuais).
