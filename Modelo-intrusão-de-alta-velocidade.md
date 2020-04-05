@@ -1,5 +1,7 @@
-- modelo
-https://github.com/Dirack/proSU/files/4434729/forelIntrusaoAltavel.zip
+> Modelo de uma intrusão de alta velocidade retirado do livro Seismic data processing with SU
+> de David Forel e Wayne Pannington.
+
+Baixe este modelo no link a seguir: [forelIntrusaoAltavel.zip](https://github.com/Dirack/proSU/files/4434729/forelIntrusaoAltavel.zip)
 
 ```
 # Arquivo de interfaces para o programa geomodel
