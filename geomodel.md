@@ -41,4 +41,4 @@ Gerar imagem eps de modelo gerado com a opção -m
 ~$ geomodel -i <modelo.bin> <interfaces.itf>
 ```
 
-[Para mais detalhes consulte os manuais de uso dos programas desta biblioteca](https://github.com/Dirack/Shellinclude/blob/master/manuais) (Manual ainda não disponível).
+[Para mais detalhes consulte os manuais de uso dos programas desta biblioteca](https://github.com/Dirack/proSU/blob/master/manuais).
