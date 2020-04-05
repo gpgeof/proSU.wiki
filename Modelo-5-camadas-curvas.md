@@ -5,6 +5,8 @@ Baixe este modelo no link a seguir: [forel5camadas.zip](https://github.com/Dirac
 
 * Imagem eps do modelo:
 
+![Imagem](https://user-images.githubusercontent.com/30205197/78509294-7e245780-7763-11ea-904d-7facf46c4d14.png)
+
 * Arquivo itf que gera este modelo:
 
 ```
