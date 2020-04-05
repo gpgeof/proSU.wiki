@@ -16,24 +16,38 @@ Exibe essa tela de ajuda e sai
 **\-v \-\-version**
 Exibe a versão do programa e sai
 
-**\-m \-\-model**
-Gerar o modelo de interfaces no fomato binário lido pelo programa triseis
+**-c --create** Criar um novo modelo
 
-**\-i \-\-image**
-Gerar imagem eps de modelo gerado com a opção -m
+**-a --add** Adicionar interface
+
+**-s --see** Ver interfaces geradas
+
+**-r --remove** Remover última interface
 
 #### EXEMPLOS DE USO
 
-* Para gerar um modelo em formato binário a partir de um arquivo de interfaces:
+* Para gerar um arquivo de interfaces com as dimensões xmin=0 xmax=12 zmin=0 zmax=3.5:
 
 ```sh
-~$ geomodel -m <modelo.bin> <interfaces.itf>
+~$ interfaceBuilder -c arquivo.itf 0 12 0 3.5
 ```
 
-* Para gerar uma imagem eps a partir do arquivo binário gerado anteriormente e do arquivo de interfaces:
+A primeira interface é a própria superfície de aquisição (zmin constante) gerada no momento da criação do modelo.
+
+* Adicionar uma interface ao modelo:
 
 ```sh
-~$ geomodel -i <modelo.bin> <interfaces.itf>
+~$ interfaceBuilder -a <arquivo.itf> x=x1,x2,x3...xn y=y1,y2,y3...yn sfill=p1,s1
+```
+
+```sh
+~$ interfaceBuilder -s <arquivo.itf>
+```
+
+* Para remover a última interface adicionada ao modelo (A primeira interface não pode ser removida):
+
+```sh
+~$ interfaceBuilder -r <arquivo.itf>
 ```
 
 [Para mais detalhes consulte os manuais de uso dos programas desta biblioteca](https://github.com/Dirack/proSU/blob/master/manuais).
